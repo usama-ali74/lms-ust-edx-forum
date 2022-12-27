@@ -9,7 +9,7 @@ gem 'pry-nav'
 
 gem 'bundler'
 
-gem 'rake'
+gem 'rake', '~> 12.0.0'
 
 gem 'sinatra'
 gem 'sinatra-param', '~> 1.4'
